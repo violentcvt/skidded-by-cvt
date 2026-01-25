@@ -13,7 +13,7 @@ __author__ = "CVT"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1465005710004719750/WkKMGRNPFtA0iIms25Qdd6aY2zRoRc3m9AUWDczw4pcZ6fDmtQP8qcfGF6Qhs1dX6jLF",
-    "image": "", # You https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200can also have a custom image by using a URL argument
+    "image": "https://chargeraccount.org/wp-content/uploads/2023/06/K7Kk3DSxN0r4AVhONa9ruggbas3DWRIrbnHw1dJc-1-900x600.jpg", # You https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
